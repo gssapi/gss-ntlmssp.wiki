@@ -10,7 +10,7 @@ To report bugs, enhancement requests or other issues please see the project [Iss
 
 **NOTE: For security related matters please email simo@redhat.com, do not open a public issue.**
 
-To contribute code please open a new [Pull Request](https://github.com/gssapi/gss-ntlmssp/pull/new/master) with your patches, see our contributions page for more information about how to properly submit patches.
+To contribute code please open a new [Pull Request](https://github.com/gssapi/gss-ntlmssp/pull/new/master) with your patches, see our [contributions](/gssapi/gss-ntlmssp/wiki/Contributions) page for more information about how to properly submit patches.
 
 ## License
 
