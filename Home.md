@@ -2,7 +2,8 @@
 
 ## Releases
 
-The current release is: 0.8.0 [src] For older releases see the [Releases](https://github.com/gssapi/gss-ntlmssp/releases) page.
+For the current release see the [Releases](https://github.com/gssapi/gss-ntlmssp/releases) page.
+For older releases see the old [Pagure Release](https://docs.pagure.org/gssntlmssp/Releases.md) page
 
 ## Contributions
 
