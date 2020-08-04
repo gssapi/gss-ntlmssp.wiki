@@ -34,6 +34,14 @@ int my_function(int my_args, char *my_string)
 ```
 
 Note that only functions put the open braces on a new line, in all other cases the open braces must be not be placed on a new line.
+Should you run into issue because return type, function name and first argument are so long they do not fit the 80 columns limit here is how you should deal with it:
+```
+struct my_very_long_struct_name *for_my_very_long_function_name(
+                                       struct with_a_very_long_argument *name,
+                                       int and_some_more);
+```
+Indentation for the arguments in this case is a multiple of 4 spaces such that the longest argument still fits within the 80 cols limit.
+
 
 Switch/case statements do not indent the case statements:
 
