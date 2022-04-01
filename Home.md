@@ -15,4 +15,4 @@ To contribute code please open a new [Pull Request](https://github.com/gssapi/gs
 
 ## License
 
-The project is currently distributed under the [LGPLv3](https://www.gnu.org/licenses/lgpl-3.0.en.html) license.
+The project is currently distributed under the permissive ISC license, see the COPYING file in the root directory.
